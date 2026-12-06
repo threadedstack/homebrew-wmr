@@ -1,15 +1,15 @@
 class Wmr < Formula
   desc "wmr: projects and machines"
   homepage "https://github.com/threadedstack/wmr-releases"
-  url "https://github.com/threadedstack/wmr-releases/releases/download/v0.0.81/wmr-0.0.81-macos-arm64"
-  version "0.0.81"
-  sha256 "6475144afc24dbbd6cdc929461f80227b0c91c5723f639ed848f87ee263cfffc"
+  url "https://github.com/threadedstack/wmr-releases/releases/download/v0.0.82/wmr-0.0.82-macos-arm64"
+  version "0.0.82"
+  sha256 "74b05618479350f369a8e2de77f0960ad04977de086ada3b26df1873b3ddce4f"
 
   depends_on :macos
   depends_on arch: :arm64
 
   def install
-    bin.install "wmr-0.0.81-macos-arm64" => "wmr"
+    bin.install "wmr-0.0.82-macos-arm64" => "wmr"
   end
 
   test do
