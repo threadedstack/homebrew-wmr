@@ -1,6 +1,6 @@
 cask "wmr-app" do
-  version "0.0.94"
-  sha256 "f82b79b68d7b474f30cd35155e42753a11cfe12c4b5fe6d64b83e61d53594607"
+  version "0.0.95"
+  sha256 "31fe1cee3ca9f475d360a0c2c19b49afb48bede08a8a74c19f144324d97a815a"
 
   url "https://github.com/threadedstack/wmr-releases/releases/download/v#{version}/wmr-#{version}-macos-arm64.dmg"
   name "wmr"
